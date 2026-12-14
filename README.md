@@ -1,2 +1,18 @@
-# smart-calculator-python
-A simple and interactive Python calculator with basic mathematical operations.
+print("=== Smart Calculato ===")
+
+num1 = float(input("Enter first number: "))
+operator = input("Choose (+, -, *, /): ")
+num2 = float(input("Enter second number: "))
+
+if operator == "+":
+    result = num1 + num2
+elif operator == "-":
+    result = num1 - num2
+elif operator == "*":
+    result = num1 * num2
+elif operator == "/":
+    result = num1 / num2 if num2 != 0 else "Cannot divide by zero!"
+else:
+    result = "Invalid operator!"
+
+print("Result:", result)
