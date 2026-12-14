@@ -1,4 +1,4 @@
-print("=== Smart Calculato ===")
+print("=== Smart Calculator ===")
 
 num1 = float(input("Enter first number: "))
 operator = input("Choose (+, -, *, /): ")
